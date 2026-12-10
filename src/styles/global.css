@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-primary: #790603;
+    --color-dark: #000000;
+    --color-light: #FFFFFF;
+    --color-Vinho: #4F0E08;
+    --color-Terracota: #B43526;
+    --color-Dourado: #E5A659;
+    --color-Bege: #DFBC94;
+
+    --font-size-h1: 64px;
+    --font-size-h2: 50px;
+    --font-size-h3: 40px;
+    --font-size-h4: 35px;
+    --font-size-h5: 30px;
+    --font-size-h6: 25px;
+    --font-size-body: 16px;
+    --font-size-button: 16px;
+    --font-size-caption: 14px;
+
+    --font-title: "Shrikhand", serif;
+    --font-subtitle: "Instrument Serif", serif;
+    --font-body: "Inter", sans-serif;
+}
